@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bracar Motors | Excellence in Motion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <!-- Loading Screen Profissional -->
+    <div id="loader-wrapper">
+        <div class="loader-content">
+            <h2 class="logo-loader">BRACAR</h2>
+            <div class="progress-bar"><div id="progress"></div></div>
+            <p>Sincronizando motores...</p>
+        </div>
+    </div>
+
+    <!-- Canvas para o Showroom 3D -->
+    <canvas id="showroom3d"></canvas>
+
+    <nav class="glass-nav">
+        <div class="logo">BRACAR<span>MOTORS</span></div>
+        <div class="menu">
+            <a href="#home">Início</a>
+            <a href="#estoque">Estoque</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#contato" class="cta-nav">Falar com Consultor</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1 class="split-type">DEFININDO O <br><span>PRESTÍGIO.</span></h1>
+            <p>A maior vitrine de veículos premium e exóticos do país.</p>
+            <div class="hero-stats">
+                <div class="stat"><strong>+500</strong><span>Entregas</span></div>
+                <div class="stat"><strong>100%</strong><span>Procedência</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="estoque" class="inventory">
+        <div class="section-title">
+            <h2>Nosso Galpão Exclusivo</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="esportivo">Esportivos</button>
+                <button class="filter-btn" data-filter="suv">SUVs</button>
+            </div>
+        </div>
+
+        <div id="car-container" class="car-grid">
+            <!-- Renderizado dinamicamente pelo JS -->
+        </div>
+    </section>
+
+    <section id="contato" class="contact-area">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>O carro dos seus sonhos está a um clique.</h2>
+                <p>Nossos especialistas estão prontos para uma consultoria personalizada.</p>
+                <div class="wpp-box">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <span>Atendimento Imediato</span>
+                        <p>(11) 99999-8888</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper">
+                <form id="purchaseForm">
+                    <h3>Formulário de Intenção</h3>
+                    <div class="input-row">
+                        <input type="text" id="name" placeholder="Seu Nome" required>
+                        <input type="email" id="email" placeholder="E-mail" required>
+                    </div>
+                    <select id="modelChoice" required>
+                        <option value="">Qual modelo deseja?</option>
+                    </select>
+                    <textarea id="message" placeholder="Deseja dar um veículo na troca? Detalhe aqui..."></textarea>
+                    <button type="submit" class="btn-send">Enviar Proposta <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
